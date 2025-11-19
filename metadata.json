@@ -1,0 +1,5 @@
+{
+  "name": "NovaPOS - Sistema de Ventas e Inventario",
+  "description": "Un sistema de punto de venta moderno y completo con gestión de inventario, compras a proveedores, registro de gastos y análisis financiero en tiempo real, diseñado para integración con Supabase.",
+  "requestFramePermissions": []
+}
